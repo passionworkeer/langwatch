@@ -1,5 +1,29 @@
 # Changelog
 
+## [2.5.0](https://github.com/langwatch/langwatch/compare/python-sdk@v2.4.0...python-sdk@v2.5.0) (2026-12-29)
+
+
+### Features
+
+* **evaluation:** read online evaluation results over the api, cli and mcp ([#11310](https://github.com/langwatch/langwatch/issues/11310)) ([70dd3ea](https://github.com/langwatch/langwatch/commit/70dd3eaf18bef3ccda42d4171b6147994b792ff4))
+* **gateway:** set the address of a virtual key's own OpenAI credential ([#11398](https://github.com/langwatch/langwatch/issues/11398)) ([d1925ec](https://github.com/langwatch/langwatch/commit/d1925ec853478e5b1ee540e9cfbd911cc09a81ae))
+* **monitor:** add and remove a judge's examples in its editor ([#11335](https://github.com/langwatch/langwatch/issues/11335)) ([cf15e00](https://github.com/langwatch/langwatch/commit/cf15e00776f3bef41d3b2b851547635cf7ba660f))
+* **monitor:** exact checks, Langy in the open editor, cost cards and daily judge checks ([#11349](https://github.com/langwatch/langwatch/issues/11349)) ([c248286](https://github.com/langwatch/langwatch/commit/c24828623f4b77c5fbcc2061c4aa3ee651878a35))
+* **online-evaluations:** give everyone the new evaluations and stop calling langevals ([#11437](https://github.com/langwatch/langwatch/issues/11437)) ([8bb3262](https://github.com/langwatch/langwatch/commit/8bb3262288f3f5a0226d1e43816460a14f3eb79b))
+
+
+### Bug Fixes
+
+* **evaluation:** a guardrail call that outlasts the plain JSON wait still answers passed ([#11392](https://github.com/langwatch/langwatch/issues/11392)) ([f6e01c7](https://github.com/langwatch/langwatch/commit/f6e01c71e1f191c3633a450f7e2fb0da778a8f3c))
+* **evaluation:** a plain JSON evaluate call sent again after its 504 gets the first judge's answer ([#11390](https://github.com/langwatch/langwatch/issues/11390)) ([048ec07](https://github.com/langwatch/langwatch/commit/048ec073b94e831d35f96cdffbc5847fbc0aad0c)), closes [#10938](https://github.com/langwatch/langwatch/issues/10938)
+* **security:** fix CVE-2026-120506, CVE-2026-111186, CVE-2026-111182 and 1 more (orjson) ([#11449](https://github.com/langwatch/langwatch/issues/11449)) ([18a3e82](https://github.com/langwatch/langwatch/commit/18a3e824292cbc15c636ecdfe1c47f8b1d1f5c17))
+
+
+### Miscellaneous
+
+* **main:** release clickhouse-serverless 0.7.0 ([#10524](https://github.com/langwatch/langwatch/issues/10524)) ([a4a88b1](https://github.com/langwatch/langwatch/commit/a4a88b1dc5217950c5ec2f4ba747beb1e8500c53))
+* **main:** release sdks/go 1.3.0 ([#10429](https://github.com/langwatch/langwatch/issues/10429)) ([17ce0ca](https://github.com/langwatch/langwatch/commit/17ce0ca21192c8b6800ae222e09333dcb6d66d16))
+
 ## [2.4.0](https://github.com/langwatch/langwatch/compare/python-sdk@v2.3.0...python-sdk@v2.4.0) (2026-12-27)
 
 
