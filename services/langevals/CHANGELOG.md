@@ -1,5 +1,24 @@
 # Changelog
 
+## [3.4.0](https://github.com/langwatch/langwatch/compare/langevals@v3.3.0...langevals@v3.4.0) (2026-12-29)
+
+
+### Features
+
+* **data-privacy:** find names in the process instead of Presidio, and run Strict without langevals ([#11376](https://github.com/langwatch/langwatch/issues/11376)) ([e584f94](https://github.com/langwatch/langwatch/commit/e584f949440cac65e50cc92050c81cfcd6bab9f5))
+* **online-evaluations:** give everyone the new evaluations and stop calling langevals ([#11437](https://github.com/langwatch/langwatch/issues/11437)) ([8bb3262](https://github.com/langwatch/langwatch/commit/8bb3262288f3f5a0226d1e43816460a14f3eb79b))
+
+
+### Bug Fixes
+
+* **models:** name a dead judge key, keep "I" out of [PERSON], explain the Presidio fallback ([#10997](https://github.com/langwatch/langwatch/issues/10997)) ([8491b21](https://github.com/langwatch/langwatch/commit/8491b215ff8f27efd0e02d0249ec2ad015528e05))
+* **security:** fix CVE-2026-120506, CVE-2026-111186, CVE-2026-111182 and 1 more (orjson) ([#11449](https://github.com/langwatch/langwatch/issues/11449)) ([18a3e82](https://github.com/langwatch/langwatch/commit/18a3e824292cbc15c636ecdfe1c47f8b1d1f5c17))
+
+
+### Miscellaneous
+
+* point in-app docs links at langwatch.ai/docs ([#11009](https://github.com/langwatch/langwatch/issues/11009)) ([d99fa68](https://github.com/langwatch/langwatch/commit/d99fa6885b8a867255f45cc45e9141195de1d8e6))
+
 ## [3.3.0](https://github.com/langwatch/langwatch/compare/langevals@v3.2.0...langevals@v3.3.0) (2026-12-27)
 
 
